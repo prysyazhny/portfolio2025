@@ -63,7 +63,7 @@ const socialItems = [
 export default function PortfolioPage() {
   return (
     <SidebarProvider>
-      <div className="flex min-h-screen w-full">
+      <div className="flex min-h-screen w-full font-sans bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100" style={{ fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif' }}>
         <Sidebar className="w-64 border-r">
           <SidebarContent>
             <SidebarGroup>
